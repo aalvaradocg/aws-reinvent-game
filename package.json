@@ -1,0 +1,14 @@
+{
+  "name": "super-kiro-world",
+  "version": "1.0.0",
+  "description": "A 2D platformer game with particle effects",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "fast-check": "^3.15.0"
+  }
+}
